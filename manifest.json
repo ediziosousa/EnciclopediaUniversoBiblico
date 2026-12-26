@@ -1,0 +1,24 @@
+{
+  "name": "Enciclopédia Universo Bíblico",
+  "short_name": "Universo Bíblico",
+  "description": "Personagens, povos, lugares e costumes das Escrituras.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#010A1C",
+  "theme_color": "#010A1C",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
